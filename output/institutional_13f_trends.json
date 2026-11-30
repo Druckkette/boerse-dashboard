@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "current_cusip_mapping_coverage": 0.18781844528584116,
+    "current_cusip_mapping_coverage": 0.18735100266442295,
     "current_cusips": 21393,
     "current_period": "2026-06-30",
     "datasets": [
@@ -13,11 +13,11 @@
         "url": "https://www.sec.gov/files/structureddata/data/form-13f-data-sets/01mar2026-31may2026_form13f.zip"
       }
     ],
-    "generated_at_utc": "2026-11-23 18:09:25",
+    "generated_at_utc": "2026-11-30 19:12:44",
     "large_holder_min_value_usd": 10000000.0,
     "manager_names_included": false,
-    "matched_cusips": 4376,
-    "matched_tickers": 3201,
+    "matched_cusips": 4366,
+    "matched_tickers": 3191,
     "previous_period": "2026-03-31",
     "source": "SEC Form 13F Data Sets",
     "source_url": "https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets",
@@ -18029,26 +18029,6 @@
       "total_value_usd": 470302856.0,
       "trend": "positive"
     },
-    "EBMT": {
-      "cusip": "26942G100",
-      "holder_count": 105,
-      "holder_count_delta": 11,
-      "holder_count_delta_pct": 0.11702127659574457,
-      "large_holder_count": 1,
-      "large_holder_delta": -2,
-      "large_holder_delta_pct": -0.6666666666666667,
-      "period": "2026-06-30",
-      "previous_holder_count": 94,
-      "previous_large_holder_count": 3,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 4593946.0,
-      "previous_total_value_usd": 92723916.0,
-      "total_shares": 4379466.0,
-      "total_shares_delta_pct": -0.04668753180816665,
-      "total_value_delta_pct": 0.08328114615003956,
-      "total_value_usd": 100446070.0,
-      "trend": "negative"
-    },
     "EBS": {
       "cusip": "29089Q105",
       "holder_count": 196,
@@ -24902,25 +24882,6 @@
       "total_shares_delta_pct": -0.09074390179111591,
       "total_value_delta_pct": -0.5899364058491849,
       "total_value_usd": 8862702.0,
-      "trend": "neutral"
-    },
-    "GRDX": {
-      "cusip": "33749P507",
-      "holder_count": 19,
-      "holder_count_delta": 5,
-      "holder_count_delta_pct": 0.3571428571428572,
-      "large_holder_count": 0,
-      "large_holder_delta": 0,
-      "period": "2026-06-30",
-      "previous_holder_count": 14,
-      "previous_large_holder_count": 0,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 366853.0,
-      "previous_total_value_usd": 741043.0,
-      "total_shares": 638063.0,
-      "total_shares_delta_pct": 0.739287943672261,
-      "total_value_delta_pct": 2.9049488356276223,
-      "total_value_usd": 2893735.0,
       "trend": "neutral"
     },
     "GRI": {
@@ -34211,26 +34172,6 @@
       "total_value_usd": 417424698.0,
       "trend": "positive"
     },
-    "LXFR": {
-      "cusip": "G5698W116",
-      "holder_count": 139,
-      "holder_count_delta": -3,
-      "holder_count_delta_pct": -0.021126760563380254,
-      "large_holder_count": 13,
-      "large_holder_delta": 4,
-      "large_holder_delta_pct": 0.4444444444444444,
-      "period": "2026-06-30",
-      "previous_holder_count": 142,
-      "previous_large_holder_count": 9,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 27340933.0,
-      "previous_total_value_usd": 321472928.0,
-      "total_shares": 25016006.0,
-      "total_shares_delta_pct": -0.08503466213095212,
-      "total_value_delta_pct": 0.3624454311748453,
-      "total_value_usd": 437989322.0,
-      "trend": "positive"
-    },
     "LXRX": {
       "cusip": "528872302",
       "holder_count": 151,
@@ -40391,26 +40332,6 @@
       "total_value_usd": 1578153411.0,
       "trend": "positive"
     },
-    "NWE": {
-      "cusip": "668074305",
-      "holder_count": 378,
-      "holder_count_delta": 5,
-      "holder_count_delta_pct": 0.013404825737265424,
-      "large_holder_count": 60,
-      "large_holder_delta": -3,
-      "large_holder_delta_pct": -0.04761904761904767,
-      "period": "2026-06-30",
-      "previous_holder_count": 373,
-      "previous_large_holder_count": 63,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 63098169.0,
-      "previous_total_value_usd": 4056955335.0,
-      "total_shares": 65087474.0,
-      "total_shares_delta_pct": 0.03152714304594162,
-      "total_value_delta_pct": 0.03374572301028311,
-      "total_value_usd": 4193860226.0,
-      "trend": "negative"
-    },
     "NWFL": {
       "cusip": "669549107",
       "holder_count": 113,
@@ -42917,25 +42838,6 @@
       "total_value_usd": 793784874.0,
       "trend": "positive"
     },
-    "PASG": {
-      "cusip": "702712209",
-      "holder_count": 30,
-      "holder_count_delta": -5,
-      "holder_count_delta_pct": -0.1428571428571429,
-      "large_holder_count": 0,
-      "large_holder_delta": 0,
-      "period": "2026-06-30",
-      "previous_holder_count": 35,
-      "previous_large_holder_count": 0,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 1894143.0,
-      "previous_total_value_usd": 14536850.0,
-      "total_shares": 4958063.0,
-      "total_shares_delta_pct": 1.6175758641243032,
-      "total_value_delta_pct": -0.020053931904091993,
-      "total_value_usd": 14245329.0,
-      "trend": "neutral"
-    },
     "PASW": {
       "cusip": "G5880S113",
       "holder_count": 4,
@@ -43312,26 +43214,6 @@
       "total_value_delta_pct": -0.3084480293647488,
       "total_value_usd": 6032869049.0,
       "trend": "negative"
-    },
-    "PCRX": {
-      "cusip": "695127100",
-      "holder_count": 255,
-      "holder_count_delta": 13,
-      "holder_count_delta_pct": 0.05371900826446274,
-      "large_holder_count": 21,
-      "large_holder_delta": 0,
-      "large_holder_delta_pct": 0.0,
-      "period": "2026-06-30",
-      "previous_holder_count": 242,
-      "previous_large_holder_count": 21,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 45901155.0,
-      "previous_total_value_usd": 1009792422.0,
-      "total_shares": 46467326.0,
-      "total_shares_delta_pct": 0.012334569794594463,
-      "total_value_delta_pct": 0.09783018553886524,
-      "total_value_usd": 1108580602.0,
-      "trend": "neutral"
     },
     "PCSA": {
       "cusip": "74275C403",
@@ -45898,25 +45780,6 @@
       "total_value_usd": 9026755341.0,
       "trend": "negative"
     },
-    "PTLE": {
-      "cusip": "G7377S127",
-      "holder_count": 1,
-      "holder_count_delta": 0,
-      "holder_count_delta_pct": 0.0,
-      "large_holder_count": 0,
-      "large_holder_delta": 0,
-      "period": "2026-06-30",
-      "previous_holder_count": 1,
-      "previous_large_holder_count": 0,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 2669.0,
-      "previous_total_value_usd": 15373.0,
-      "total_shares": 99.0,
-      "total_shares_delta_pct": -0.962907455976021,
-      "total_value_delta_pct": -0.9551811617771417,
-      "total_value_usd": 689.0,
-      "trend": "neutral"
-    },
     "PTLO": {
       "cusip": "73642K106",
       "holder_count": 173,
@@ -48051,25 +47914,6 @@
       "total_shares_delta_pct": 0.01423370144842262,
       "total_value_delta_pct": 0.008419770128149207,
       "total_value_usd": 699536658.0,
-      "trend": "positive"
-    },
-    "RLYB": {
-      "cusip": "75120L209",
-      "holder_count": 38,
-      "holder_count_delta": 0,
-      "holder_count_delta_pct": 0.0,
-      "large_holder_count": 3,
-      "large_holder_delta": 3,
-      "period": "2026-06-30",
-      "previous_holder_count": 38,
-      "previous_large_holder_count": 0,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 4778484.0,
-      "previous_total_value_usd": 42767247.0,
-      "total_shares": 11888452.0,
-      "total_shares_delta_pct": 1.4879129029206752,
-      "total_value_delta_pct": 0.8529399846569503,
-      "total_value_usd": 79245142.0,
       "trend": "positive"
     },
     "RM": {
@@ -53264,26 +53108,6 @@
       "total_value_delta_pct": -0.4812153929961209,
       "total_value_usd": 1354226.0,
       "trend": "neutral"
-    },
-    "SSTI": {
-      "cusip": "82536T107",
-      "holder_count": 77,
-      "holder_count_delta": -12,
-      "holder_count_delta_pct": -0.1348314606741573,
-      "large_holder_count": 2,
-      "large_holder_delta": 1,
-      "large_holder_delta_pct": 1.0,
-      "period": "2026-06-30",
-      "previous_holder_count": 89,
-      "previous_large_holder_count": 1,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 8408008.0,
-      "previous_total_value_usd": 54566654.0,
-      "total_shares": 7100382.0,
-      "total_shares_delta_pct": -0.15552149807659554,
-      "total_value_delta_pct": 0.1493154408917945,
-      "total_value_usd": 62714298.0,
-      "trend": "positive"
     },
     "SSTK": {
       "cusip": "825690100",
@@ -58760,26 +58584,6 @@
       "total_shares_delta_pct": 0.199467208476499,
       "total_value_delta_pct": 2.9423262719533567,
       "total_value_usd": 58767146.0,
-      "trend": "positive"
-    },
-    "VBNK": {
-      "cusip": "92512J106",
-      "holder_count": 53,
-      "holder_count_delta": 9,
-      "holder_count_delta_pct": 0.20454545454545459,
-      "large_holder_count": 9,
-      "large_holder_delta": 4,
-      "large_holder_delta_pct": 0.8,
-      "period": "2026-06-30",
-      "previous_holder_count": 44,
-      "previous_large_holder_count": 5,
-      "previous_period": "2026-03-31",
-      "previous_total_shares": 11564216.0,
-      "previous_total_value_usd": 162488714.0,
-      "total_shares": 12480120.0,
-      "total_shares_delta_pct": 0.07920156455050642,
-      "total_value_delta_pct": 0.5682344005750455,
-      "total_value_usd": 254820391.0,
       "trend": "positive"
     },
     "VC": {
